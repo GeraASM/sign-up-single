@@ -1,0 +1,10 @@
+.learn__error-text {
+    margin-top: 4px;
+    text-align: end;
+    display: block;
+    color: var(--color-red-400);
+    font-size: 11px;
+    line-height: 1.55;
+    font-weight: 500;
+    font-style: italic;
+}
